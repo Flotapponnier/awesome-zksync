@@ -46,6 +46,7 @@ zkSync Era is a ZK rollup that supports generalized EVM compatibility for the Et
 - [Block explorer](https://zksync2-mainnet.zkscan.io/)
 - [Smart contract verification](https://scan-v2.zksync.dev/contracts/verify)
 - [zkEVM debugger](https://scan-v2.zksync.dev/tools/debugger)
+- [OpenChainBench](https://openchainbench.com) - Live RPC latency, block time, and L1 finality benchmarks for zkSync Era, with cross-L2 comparison.
 
 ### Articles
 
